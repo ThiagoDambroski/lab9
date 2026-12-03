@@ -1,4 +1,3 @@
-import Image from "next/image";
 import MagiaDoJsx from "@/components/MagiaDoJSX/MagiaDoJSX"
 export default function Home() {
   return (
