@@ -8,8 +8,6 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  const date = new Date();
-
   return (
     <html lang="pt">
       <body className="flex min-h-screen flex-col items-center gap-4 p-5 md:p-20">
@@ -27,7 +25,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           {children}
         </main>
 
-        <footer>{date.getFullYear()}</footer>
+        <footer>2026</footer>
       </body>
     </html>
   );

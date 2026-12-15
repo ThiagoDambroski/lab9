@@ -1,5 +1,4 @@
 import React from 'react'
-import Link from 'next/link'
 function MagiaDoJSX() {
     const magia = <strong>Html dentro do js</strong>
     const tec = "hmtl e js"
@@ -10,9 +9,7 @@ function MagiaDoJSX() {
 
 
 
-        <Link href="/counter">
-            Counter
-        </Link>
+
     </div>
   )
 }
